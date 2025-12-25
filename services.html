@@ -1,0 +1,714 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>שירותי יעוץ כלכלי מקצועיים למשפחות — גל וילנר- אימון כלכלי למשפחות ויחידים</title>
+<meta name="description" content="גלו את מגוון השירותים שלנו: יעוץ כלכלת משפחה, תכנון תקציב, אימון פיננסי אישי ועוד. פתרונות מותאמים לכל משפחה.">
+<meta name="keywords" content="יעוץ כלכלת משפחה, יועץ כלכלי למשפחות בישראל, איך לבנות תקציב משפחתי, אימון כלכלי">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512x512.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<style>
+/* Zappy Attribution Header Styles */
+.zappy-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  box-shadow: 0px 4px 19px 0px rgba(0,0,0,0.04);
+  padding: 16px 10px;
+  text-align: center;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  color: #4a4a4a;
+  line-height: 21px;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 21px;
+  direction: ltr !important;
+  unicode-bidi: isolate;
+}
+
+    .zappy-header p {
+      margin: 0;
+      padding: 0;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 21px;
+      white-space: nowrap;
+      display: inline-block;
+      vertical-align: baseline;
+      margin-bottom: 0 !important;
+      direction: ltr !important;
+    }
+
+.zappy-header .zappy-link {
+  font-weight: 700;
+  color: #4a4a4a;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.zappy-header .zappy-link:hover {
+  opacity: 0.7;
+}</style>
+    <!-- Cookie Consent -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.css" />
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.umd.js"></script>
+    <!-- Mickidum Accessibility Toolbar -->
+    <script src="https://cdn.jsdelivr.net/gh/mickidum/acc_toolbar/acctoolbar/acctoolbar.min.js"></script>
+<!-- Zappy Analytics -->
+<script>
+(function() {
+  'use strict';
+  
+  // Configuration
+  var config = {
+    websiteId: '92645d52-b2ac-47c8-8e33-1bd82f3bb9b8',
+    apiUrl: 'https://api.zappy5.com/api/analytics/track',
+    sessionDuration: 30 * 60 * 1000, // 30 minutes
+    visitorDuration: 30 * 24 * 60 * 60 * 1000, // 30 days
+    trackPageViews: true,
+    trackClicks: true,
+    trackFormSubmissions: true
+  };
+  
+  // Generate or retrieve persistent visitor ID (30 days)
+  function getVisitorId() {
+    var visitorKey = 'zappy_visitor_' + config.websiteId;
+    var visitor = null;
+    
+    try {
+      visitor = localStorage.getItem(visitorKey);
+      if (visitor) {
+        var visitorData = JSON.parse(visitor);
+        var now = Date.now();
+        
+        // Check if visitor ID is still valid (30 days)
+        if (now - visitorData.created < config.visitorDuration) {
+          // Update last seen timestamp
+          visitorData.lastSeen = now;
+          localStorage.setItem(visitorKey, JSON.stringify(visitorData));
+          return visitorData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: LocalStorage not available');
+    }
+    
+    // Generate new visitor ID
+    var newVisitorId = 'zv_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      localStorage.setItem(visitorKey, JSON.stringify({
+        id: newVisitorId,
+        created: Date.now(),
+        lastSeen: Date.now()
+      }));
+    } catch (e) {
+      // Continue without local storage
+    }
+    
+    return newVisitorId;
+  }
+  
+  // Generate or retrieve session ID (30 minutes)
+  function getSessionId() {
+    var sessionKey = 'zappy_session_' + config.websiteId;
+    var session = null;
+    
+    try {
+      session = sessionStorage.getItem(sessionKey);
+      if (session) {
+        var sessionData = JSON.parse(session);
+        var now = Date.now();
+        
+        // Check if session is still valid
+        if (now - sessionData.timestamp < config.sessionDuration) {
+          // Update timestamp
+          sessionData.timestamp = now;
+          sessionStorage.setItem(sessionKey, JSON.stringify(sessionData));
+          return sessionData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: SessionStorage not available');
+    }
+    
+    // Generate new session ID
+    var newSessionId = 'zs_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      sessionStorage.setItem(sessionKey, JSON.stringify({
+        id: newSessionId,
+        timestamp: Date.now()
+      }));
+    } catch (e) {
+      // Continue without session storage
+    }
+    
+    return newSessionId;
+  }
+  
+  var visitorId = getVisitorId();
+  var sessionId = getSessionId();
+  
+  // Track an event
+  function trackEvent(eventType, data) {
+    data = data || {};
+    
+    var eventData = {
+      website_id: config.websiteId,
+      event_type: eventType,
+      page_path: window.location.pathname,
+      referrer: document.referrer || 'direct',
+      visitor_id: visitorId,
+      session_id: sessionId,
+      metadata: data
+    };
+    
+    // Use sendBeacon if available (better for page unload events)
+    if (navigator.sendBeacon) {
+      var blob = new Blob([JSON.stringify(eventData)], { type: 'application/json' });
+      navigator.sendBeacon(config.apiUrl, blob);
+    } else {
+      // Fallback to fetch
+      fetch(config.apiUrl, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(eventData),
+        keepalive: true
+      }).catch(function(error) {
+        console.warn('Zappy Analytics: Failed to track event', error);
+      });
+    }
+  }
+  
+  // Track page view
+  if (config.trackPageViews) {
+    trackEvent('pageview', {
+      title: document.title,
+      url: window.location.href
+    });
+  }
+  
+  // Track clicks on important elements
+  if (config.trackClicks) {
+    document.addEventListener('click', function(e) {
+      var target = e.target;
+      
+      // Track button clicks (counted as actions)
+      if (target.tagName === 'BUTTON' || target.closest('button')) {
+        var button = target.tagName === 'BUTTON' ? target : target.closest('button');
+        trackEvent('click', {
+          element: 'button',
+          text: button.textContent.trim().substring(0, 100),
+          id: button.id || null,
+          class: button.className || null
+        });
+      }
+      
+      // Track link clicks (navigation - not counted as actions)
+      else if (target.tagName === 'A' || target.closest('a')) {
+        var link = target.tagName === 'A' ? target : target.closest('a');
+        trackEvent('navigation', {
+          element: 'link',
+          text: link.textContent.trim().substring(0, 100),
+          href: link.href,
+          external: link.hostname !== window.location.hostname
+        });
+      }
+    }, true);
+  }
+  
+  // Track form submissions
+  if (config.trackFormSubmissions) {
+    document.addEventListener('submit', function(e) {
+      var form = e.target;
+      
+      trackEvent('form_submit', {
+        form_id: form.id || null,
+        form_name: form.name || null,
+        form_action: form.action || null,
+        form_method: form.method || 'GET'
+      });
+    }, true);
+  }
+  
+  // Track time on page (send on page unload)
+  var pageLoadTime = Date.now();
+  
+  window.addEventListener('beforeunload', function() {
+    var timeOnPage = Math.floor((Date.now() - pageLoadTime) / 1000); // in seconds
+    
+    trackEvent('page_unload', {
+      time_on_page: timeOnPage,
+      page_path: window.location.pathname
+    });
+  });
+  
+  // Expose tracking function globally for custom events
+  window.zappyAnalytics = {
+    track: trackEvent,
+    getVisitorId: function() { return visitorId; },
+    getSessionId: function() { return sessionId; }
+  };
+  
+})();
+</script>
+<!-- End Zappy Analytics -->
+
+    <style id="zappy-mobile-submenu-styles">
+      /* Mobile submenu accordion styles */
+      @media (max-width: 768px) {
+        .nav-menu .sub-menu, nav .sub-menu, .navbar .sub-menu, #navMenu .sub-menu {
+          position: static !important;
+          transform: none !important;
+          box-shadow: none !important;
+          background: transparent !important;
+          margin-top: 0 !important;
+          max-height: 0;
+          overflow: hidden;
+          opacity: 0;
+          visibility: hidden;
+          transition: max-height 0.3s ease, opacity 0.3s ease, visibility 0.3s ease, padding 0.3s ease;
+          padding: 0 !important;
+          border-radius: 0 !important;
+        }
+        .sub-menu.mobile-expanded {
+          max-height: 500px !important;
+          opacity: 1 !important;
+          visibility: visible !important;
+          padding: 8px 0 8px 16px !important;
+        }
+        [dir="rtl"] .sub-menu.mobile-expanded, html[lang="he"] .sub-menu.mobile-expanded, html[lang="ar"] .sub-menu.mobile-expanded {
+          padding: 8px 16px 8px 0 !important;
+        }
+        .nav-menu li:hover > .sub-menu, nav li:hover > .sub-menu, .navbar li:hover > .sub-menu, #navMenu li:hover > .sub-menu {
+          opacity: 0; visibility: hidden; pointer-events: none;
+        }
+        .nav-menu li > .sub-menu.mobile-expanded, nav li > .sub-menu.mobile-expanded, .navbar li > .sub-menu.mobile-expanded, #navMenu li > .sub-menu.mobile-expanded {
+          opacity: 1 !important; visibility: visible !important; pointer-events: auto !important;
+        }
+        .nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu) {
+          display: flex !important; flex-wrap: wrap !important; align-items: center !important;
+        }
+        .nav-menu li:has(.sub-menu) > a, nav li:has(.sub-menu) > a, .navbar li:has(.sub-menu) > a, #navMenu li:has(.sub-menu) > a {
+          flex: 1 !important;
+        }
+        .mobile-submenu-toggle {
+          display: flex !important; align-items: center !important; justify-content: center !important;
+          width: 44px !important; height: 44px !important; background: transparent !important;
+          border: none !important; cursor: pointer !important; padding: 0 !important; margin: 0 !important;
+          flex-shrink: 0 !important; -webkit-tap-highlight-color: transparent;
+        }
+        .mobile-submenu-toggle::after {
+          content: '' !important; display: block !important; width: 0 !important; height: 0 !important;
+          border-left: 6px solid transparent !important; border-right: 6px solid transparent !important;
+          border-top: 7px solid currentColor !important; transition: transform 0.3s ease !important;
+        }
+        .mobile-submenu-toggle.expanded::after { transform: rotate(180deg) !important; }
+        .nav-menu li:has(.sub-menu) > .sub-menu, nav li:has(.sub-menu) > .sub-menu, .navbar li:has(.sub-menu) > .sub-menu, #navMenu li:has(.sub-menu) > .sub-menu {
+          flex-basis: 100% !important; width: 100% !important;
+        }
+        .sub-menu a { padding: 10px 0 !important; display: block !important; font-size: 14px !important; }
+        .sub-menu a:hover { background-color: transparent !important; }
+      }
+      @media (min-width: 769px) { .mobile-submenu-toggle { display: none !important; } }
+    </style>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<!-- Zappy Attribution Header -->
+<div id="zappy-attribution-header" class="zappy-header" style="display: none;">
+  <p>Happily created by&nbsp;<a href="https://zappy5.com" target="_blank" rel="noopener noreferrer" class="zappy-link">Zappy</a></p>
+</div>
+<nav class="navbar" id="navbar">
+<div class="container nav-container">
+<div class="nav-brand">
+<a href="/" class="logo-link">
+<img src="/assets/logo.webp" alt="גל וילנר- אימון כלכלי למשפחות ויחידים" class="logo">
+</a>
+</div>
+<button class="mobile-toggle" id="mobileToggle" aria-label="פתח תפריט">
+<svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+<path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+</svg>
+<svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
+<path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+</svg>
+</button>
+<button class="phone-header-btn" aria-label="התקשר אלינו">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+</svg>
+</button>
+<ul class="nav-menu" id="navMenu">
+<li><a href="/services" class="active">שירותים</a></li>
+<li><a href="/about">אודות</a></li>
+</ul>
+<div class="nav-cta-container">
+<li class="nav-cta-item"><a href="/contact" class="nav-cta-btn">צור קשר</a></li>
+</div>
+</div>
+</nav>
+<section class="page-header">
+<div class="container">
+<h1>שירותי יועץ כלכלי למשפחות בישראל המותאמים לצרכים שלכם</h1>
+<h3>פתרונות מקיפים לניהול כלכלי משפחתי, תכנון פיננסי ואימון אישי - כל מה שצריך כדי להשיג יציבות כלכלית</h3>
+</div>
+</section>
+<section class="section service-section" id="איך-לבנות-תקציב-משפחתי-הדרך-הנכונה" data-zappy-section="true">
+  <div class="container">
+    <div class="service-detail">
+      
+<div class="service-detail-img">
+<img data-placeholder="service-4" data-context="יועץ כלכלי מציג תוכנית תקציב משפחתי מפורטת על לוח לבן במשרד מודרני, זוג צעיר מקשיב בעניין" src="/assets/service-service-4.webp" alt="ייעוץ לבניית תקציב משפחתי מקיף" class="service-img">
+</div>
+<div class="service-detail-content">
+<h2>איך לבנות תקציב משפחתי - הדרך הנכונה</h2>
+<p>אחד השאלות הנפוצות ביותר שמשפחות שואלות הוא <strong>"איך לבנות תקציב משפחתי"</strong> שעובד באמת. בניית תקציב משפחתי אפקטיבי היא הבסיס לניהול כלכלי מוצלח, והיא דורשת יותר מסתם רשימה של הכנסות והוצאות.</p>
+<p>בשירות זה, נעבור יחד על כל ההיבטים של התקציב המשפחתי שלכם:</p>
+<ul>
+<li>מיפוי מלא של כל ההכנסות וההוצאות הקבועות והמשתנות</li>
+<li>זיהוי הוצאות מיותרות והזדמנויות לחיסכון</li>
+<li>הקצאת תקציבים לקטגוריות שונות (מזון, חינוך, בילויים וכו')</li>
+<li>בניית קרן חירום ותכנון חיסכון לטווח ארוך</li>
+<li>כלים דיגיטליים לניהול ומעקב אחר התקציב</li>
+<li>התאמת התקציב לפי שינויים בחיים (לידה, מעבר דירה וכו')</li>
+</ul>
+<p>התוצאה: תקציב משפחתי ברור, מציאוטי ומותאם לצרכים שלכם, שיעזור לכם להשיג שליטה מלאה על הכספים.</p>
+</div>
+
+    </div>
+  </div>
+</section>
+<section class="section service-section" id="תכנון-פיננסי-משפחתי-לטווח-ארוך" data-zappy-section="true">
+  <div class="container">
+    <div class="service-detail reverse">
+      
+<div class="service-detail-img">
+<img data-placeholder="service-5" data-context="משפחה צעירה יושבת סביב שולחן עם מסמכים ומחשב, מתכננת עתיד פיננסי עם גרפים של חיסכון והשקעות" src="/assets/service-service-5.webp" alt="תכנון פיננסי משפחתי לטווח ארוך" class="service-img">
+</div>
+<div class="service-detail-content">
+<h2>תכנון פיננסי משפחתי לטווח ארוך</h2>
+<p>מעבר לניהול תקציב חודשי, <strong>יעוץ כלכלת משפחה</strong> מקצועי כולל גם תכנון פיננסי לטווח ארוך. זה אומר להסתכל קדימה ולהכין את המשפחה ליעדים גדולים ולאתגרים עתידיים.</p>
+<p>בשירות התכנון הפיננסי, נבנה יחד תוכנית מקיפה שכוללת:</p>
+<ul>
+<li>הגדרת יעדים פיננסיים לטווח קצר, בינוני וארוך (דירה, חינוך, פנסיה)</li>
+<li>חישוב הסכומים הנדרשים להשגת כל יעד</li>
+<li>בניית אסטרטגיית חיסכון והשקעה מותאמת</li>
+<li>תכנון מס ואופטימיזציה של ההטבות הממשלתיות</li>
+<li>ביטוח משפחתי ותכנון סיכונים</li>
+<li>תכנון ירושה והעברת נכסים</li>
+</ul>
+<p>כ<strong>יועץ כלכלי למשפחות בישראל</strong>, אני מכיר לעומק את האפשרויות הזמינות למשפחות ישראליות ואת הדרכים לנצל אותן בצורה הטובה ביותר.</p>
+</div>
+
+    </div>
+  </div>
+</section>
+<section class="section service-section" id="אימון-כלכלי-ליחידים-ומשפחות-ליווי-צמוד" data-zappy-section="true">
+  <div class="container">
+    <div class="service-detail">
+      
+<div class="service-detail-img">
+<img data-placeholder="service-6" data-context="אישה צעירה מקבלת ייעוץ כלכלי אישי במשרד מודרני, עם מסמכים וגרפים על מסך מחשב" src="/assets/service-service-6.webp" alt="אימון כלכלי אישי ומעקב שוטף" class="service-img">
+</div>
+<div class="service-detail-content">
+<h2>אימון כלכלי ליחידים ומשפחות - ליווי צמוד</h2>
+<p>שינוי הרגלי הוצאה וניהול כלכלי דורש זמן, מוטיבציה ותמיכה. שירות ה<strong>אימון כלכלי ליחידים ומשפחות</strong> שלנו מספק לכם את הליווי הצמוד שתצטרכו לאורך כל הדרך.</p>
+<p>מה כולל האימון הכלכלי:</p>
+<ul>
+<li>פגישות תקופתיות למעקב אחר התקדמות והתאמת התוכנית</li>
+<li>תמיכה רגשית ומוטיבציונית בתקופות קשות</li>
+<li>כלים ושיטות לשיפור הרגלי הוצאה וחיסכון</li>
+<li>מענה מהיר לשאלות ובעיות שעולות בדרך</li>
+<li>התאמת התוכנית לפי שינויים בחיים ובמצב הכלכלי</li>
+<li>חיזוק ההישגים וחגיגת אבני דרך</li>
+</ul>
+<p>האימון הכלכלי מתאים במיוחד למשפחות שרוצות שינוי אמיתי ומוכנות להשקיע בעצמן. זה לא רק ייעוץ - זה שותפות לטווח ארוך.</p>
+</div>
+
+    </div>
+  </div>
+</section>
+<section class="section service-section" id="ייעוץ-למשכנתא-ורכישת-דירה" data-zappy-section="true">
+  <div class="container">
+    <div class="service-detail reverse">
+      
+<div class="service-detail-img">
+<img data-placeholder="service-7" data-context="זוג צעיר בפגישה עם יועץ כלכלי, בוחן אפשרויות משכנתא ומימון לרכישת דירה עם מסמכים ומחשב" src="/assets/service-service-7.webp" alt="ייעוץ למשכנתא ורכישת דירה" class="service-img">
+</div>
+<div class="service-detail-content">
+<h2>ייעוץ למשכנתא ורכישת דירה</h2>
+<p>רכישת דירה היא אחת ההחלטות הפיננסיות החשובות ביותר בחיי המשפחה. <strong>יעוץ כלכלת משפחה</strong> מקצועי יכול לעזור לכם לקבל החלטות נכונות ולחסוך אלפי שקלים.</p>
+<p>בשירות זה נעזור לכם:</p>
+<ul>
+<li>לחשב את יכולת הרכישה האמיתית שלכם</li>
+<li>לתכנן את המקדמה והוצאות הרכישה</li>
+<li>להשוות בין מסלולי משכנתא שונים</li>
+<li>להבין את המשמעות של ריבית קבועה מול משתנה</li>
+<li>לנהל משא ומתן עם הבנקים</li>
+<li>לתכנן את השפעת המשכנתא על התקציב החודשי</li>
+</ul>
+<p>כ<strong>יועץ כלכלי למשפחות בישראל</strong>, אני מכיר את השוק הישראלי ואת האפשרויות הזמינות, ואוכל לעזור לכם לקבל החלטות מושכלות.</p>
+</div>
+
+    </div>
+  </div>
+</section>
+<section class="section service-section" id="תכנון-חינוך-וחיסכון-לילדים" data-zappy-section="true">
+  <div class="container">
+    <div class="service-detail">
+      
+<div class="service-detail-img">
+<img data-placeholder="service-8" data-context="משפחה עם ילדים צעירים מתכננת קרן חינוך וחיסכון עתידי עם יועץ, מסמכים ומחשב על שולחן" src="/assets/service-service-8.webp" alt="תכנון חינוך וחיסכון לילדים" class="service-img">
+</div>
+<div class="service-detail-content">
+<h2>תכנון חינוך וחיסכון לילדים</h2>
+<p>חינוך הילדים הוא אחד ההוצאות המשמעותיות ביותר של המשפחה. תכנון נכון יכול להבטיח שתוכלו לספק לילדים את החינוך הטוב ביותר מבלי לפגוע ביציבות הכלכלית של המשפחה.</p>
+<p>בשירות זה נתכנן יחד:</p>
+<ul>
+<li>הערכת עלויות החינוך לטווח ארוך (גן, בית ספר, אוניברסיטה)</li>
+<li>בניית קרן חינוך מותאמת לצרכים</li>
+<li>ניצול הטבות ממשלתיות וקצבאות ילדים</li>
+<li>תכנון חיסכון לימי הולדת, בר/בת מצווה וחתונה</li>
+<li>אסטרטגיות השקעה לטווח ארוך</li>
+<li>איזון בין צרכי הילדים לצרכי ההורים</li>
+</ul>
+<p>זהו חלק חשוב מ<strong>אימון כלכלי ליחידים ומשפחות</strong> שמבטיח שהמשפחה כולה תהנה מעתיד בטוח.</p>
+</div>
+
+    </div>
+  </div>
+</section>
+<section class="section service-section" id="ייעוץ-כלכלי-לעצמאים-ובעלי-עסקים" data-zappy-section="true">
+  <div class="container">
+    <div class="service-detail reverse">
+      
+<div class="service-detail-img">
+<img data-placeholder="service-9" data-context="איש עסקים צעיר מקבל ייעוץ כלכלי למנהלי חשבונות ועצמאים, עם מסמכים פיננסיים ומחשב נייד" src="/assets/service-service-9.webp" alt="ייעוץ כלכלי לעצמאים ובעלי עסקים" class="service-img">
+</div>
+<div class="service-detail-content">
+<h2>ייעוץ כלכלי לעצמאים ובעלי עסקים</h2>
+<p>עצמאים ובעלי עסקים מתמודדים עם אתגרים כלכליים ייחודיים - הכנסות משתנות, ניהול מס, והפרדה בין כספי העסק לכספי המשפחה. <strong>יעוץ כלכלת משפחה</strong> מותאם לעצמאים יכול לעזור לכם לנהל את המורכבות הזו.</p>
+<p>השירות כולל:</p>
+<ul>
+<li>ניהול תזרים מזומנים והכנסות משתנות</li>
+<li>הפרדה נכונה בין כספי העסק לכספים האישיים</li>
+<li>תכנון מס אופטימלי לעצמאים</li>
+<li>בניית קרן חירום לתקופות רזות</li>
+<li>תכנון פנסיוני מותאם לעצמאים</li>
+<li>ניהול חובות והלוואות עסקיות</li>
+</ul>
+<p>כ<strong>יועץ כלכלי למשפחות בישראל</strong> עם ניסיון בעבודה עם עצמאים, אני מבין את האתגרים הייחודיים ויכול לספק פתרונות מעשיים.</p>
+</div>
+
+    </div>
+  </div>
+</section>
+<section class="section service-section" id="ניהול-חובות-ופירעון-הלוואות" data-zappy-section="true">
+  <div class="container">
+    <div class="service-detail">
+      
+<div class="service-detail-img">
+<img data-placeholder="service-10" data-context="זוג מבוגר מקבל ייעוץ לניהול חובות ופירעון הלוואות, יושבים עם יועץ כלכלי במשרד מודרני" src="/assets/service-service-10.webp" alt="ייעוץ לניהול חובות ופירעון הלוואות" class="service-img">
+</div>
+<div class="service-detail-content">
+<h2>ניהול חובות ופירעון הלוואות</h2>
+<p>חובות יכולים להיות מקור ללחץ רב ולפגוע ביציבות הכלכלית של המשפחה. שירות ניהול החובות שלנו עוזר למשפחות להשתחרר מהמעגל הכלכלי הקשה ולחזור למסלול.</p>
+<p>מה נעשה יחד:</p>
+<ul>
+<li>מיפוי מלא של כל החובות וההלוואות</li>
+<li>בניית תוכנית פירעון מדורגת ומציאותית</li>
+<li>משא ומתן עם נושים להקלה בתנאים</li>
+<li>איחוד חובות והלוואות לריבית נמוכה יותר</li>
+<li>מניעת חובות עתידיים באמצעות שינוי הרגלים</li>
+<li>שיקום אשראי והחזרת היציבות הפיננסית</li>
+</ul>
+<p>זהו שירות רגיש ומכבד שמבין שכל אחד יכול להגיע למצב של חובות, והדבר החשוב הוא לצאת ממנו.</p>
+</div>
+
+    </div>
+  </div>
+</section>
+<section class="process-section">
+<div class="container">
+<h2>איך עובד התהליך?</h2>
+<div class="process-steps">
+<div class="process-step">
+<div class="step-number">1</div>
+<h3>פגישת היכרות ראשונית</h3>
+<p>נפגש לשיחה ראשונית ללא התחייבות, נכיר ונבין את המצב הכלכלי שלכם ואת היעדים שלכם.</p>
+</div>
+<div class="process-step">
+<div class="step-number">2</div>
+<h3>ניתוח ואבחון</h3>
+<p>נבצע ניתוח מעמיק של המצב הכלכלי הנוכחי, נזהה הזדמנויות ואתגרים.</p>
+</div>
+<div class="process-step">
+<div class="step-number">3</div>
+<h3>בניית תוכנית מותאמת</h3>
+<p>נבנה יחד תוכנית פעולה מפורטת ומותאמת אישית, עם יעדים ברורים ולוחות זמנים.</p>
+</div>
+<div class="process-step">
+<div class="step-number">4</div>
+<h3>יישום וליווי</h3>
+<p>נתחיל ביישום התוכנית עם ליווי צמוד, מעקב שוטף והתאמות לפי הצורך.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="cta-section">
+<div class="container">
+<div class="cta-content">
+<h2>מוכנים להתחיל את המסע לעתיד פיננסי בטוח?</h2>
+<p>בחרו את השירות המתאים לכם או צרו קשר לייעוץ אישי ומותאם. אנחנו כאן כדי לעזור לכם להשיג את היעדים הכלכליים שלכם.</p>
+<a href="/contact" class="btn-primary">קבעו פגישת ייעוץ ללא התחייבות</a>
+</div>
+</div>
+</section>
+<a href="https://wa.me/[whatsapp_handle]" target="_blank" class="whatsapp-float" aria-label="WhatsApp" rel="noopener noreferrer">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+    <!-- Legal Footer -->
+    <footer class="legal-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="all-rights-reserved">
+            <p>© 2025 גל וילנר- אימון כלכלי למשפחות ויחידים. כל הזכויות שמורות.</p>
+          </div>
+          <div class="footer-social"><a href="https://facebook.com/[facebook_handle]" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+<a href="https://instagram.com/[instagram_handle]" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="https://wa.me/[whatsapp_handle]" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div>
+          <div class="footer-legal">
+            <a href="/privacy" aria-label="מדיניות פרטיות">
+              מדיניות פרטיות
+            </a>
+            <span class="separator">|</span>
+            <a href="/accessibility" aria-label="נגישות">
+              נגישות
+            </a>
+            <span class="separator">|</span>
+            <a href="/terms" aria-label="תנאי שימוש">
+              תנאי שימוש
+            </a>
+          </div>
+        </div>
+        <div class="zappy-attribution">
+          <p>נוצר באמצעות&nbsp;<a href="https://zappy5.com" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">Zappy</a></p>
+        </div>
+      </div>
+    </footer>
+
+
+<!-- Zappy Attribution Header Script -->
+<script>
+(function() {
+  var websiteId = '92645d52-b2ac-47c8-8e33-1bd82f3bb9b8';
+  
+  // Don't show header in preview mode
+  var currentUrl = window.location.href;
+  var isPreview = currentUrl.includes('/preview/') || 
+                  currentUrl.includes('/preview-fullscreen/') || 
+                  currentUrl.includes('localhost:5001') ||
+                  currentUrl.includes('localhost:3000');
+  
+  if (isPreview) {
+    return; // Exit early in preview mode
+  }
+  
+  fetch('https://api.zappy5.com/api/website/' + websiteId + '/tier')
+    .then(function(response) { return response.json(); })
+    .then(function(data) {
+      if (data.showAttribution) {
+        var header = document.getElementById('zappy-attribution-header');
+        if (header) {
+          // Use dynamic announcement content if available
+          if (data.announcement && data.announcement.html) {
+            header.innerHTML = data.announcement.html;
+          }
+          // Apply fixed positioning styles inline (works for existing sites too)
+          header.style.cssText = 'position: fixed !important; top: 0 !important; left: 0 !important; right: 0 !important; width: 100% !important; z-index: 99999 !important; display: flex !important; justify-content: center !important; align-items: center !important; text-align: center !important; box-sizing: border-box !important;';
+          // Fix child elements that might have position: fixed from old CSS
+          var children = header.querySelectorAll('*');
+          for (var i = 0; i < children.length; i++) {
+            children[i].style.position = 'static';
+          }
+          // Get header height
+          var headerHeight = header.offsetHeight;
+          // Find and fix navbar to be fixed as well (prevents gap at top of page)
+          var navSelectors = ['nav', '.navbar', '.nav'];
+          var navbar = null;
+          for (var j = 0; j < navSelectors.length; j++) {
+            navbar = document.querySelector(navSelectors[j]);
+            if (navbar && navbar.id !== 'zappy-attribution-header') break;
+            navbar = null;
+          }
+          if (navbar) {
+            var navbarHeight = navbar.offsetHeight;
+            navbar.style.cssText += '; position: fixed !important; top: ' + headerHeight + 'px !important; left: 0 !important; right: 0 !important; width: 100% !important; z-index: 99998 !important;';
+            document.body.style.paddingTop = (headerHeight + navbarHeight) + 'px';
+          } else {
+            document.body.style.paddingTop = headerHeight + 'px';
+          }
+        }
+      }
+    })
+    .catch(function(error) {
+      console.error('Failed to check tier:', error);
+    });
+})();
+</script>
+    <div data-integration="accessibility:toolbar"></div>
+
+    <script id="zappy-mobile-submenu-script">
+    (function() {
+      function initMobileSubmenuToggles() {
+        if (window.innerWidth > 768) {
+          document.querySelectorAll('.mobile-submenu-toggle').forEach(function(btn) { btn.remove(); });
+          document.querySelectorAll('.sub-menu.mobile-expanded').forEach(function(menu) { menu.classList.remove('mobile-expanded'); });
+          return;
+        }
+        var items = document.querySelectorAll('.nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu)');
+        items.forEach(function(li) {
+          if (li.querySelector('.mobile-submenu-toggle')) return;
+          var submenu = li.querySelector('.sub-menu');
+          var parentLink = li.querySelector(':scope > a');
+          if (!submenu || !parentLink) return;
+          var toggleBtn = document.createElement('button');
+          toggleBtn.className = 'mobile-submenu-toggle';
+          toggleBtn.setAttribute('aria-label', 'Toggle submenu');
+          toggleBtn.setAttribute('type', 'button');
+          parentLink.insertAdjacentElement('afterend', toggleBtn);
+          toggleBtn.addEventListener('click', function(e) {
+            e.preventDefault(); e.stopPropagation();
+            document.querySelectorAll('.sub-menu.mobile-expanded').forEach(function(menu) {
+              if (menu !== submenu) { menu.classList.remove('mobile-expanded'); var t = menu.parentElement.querySelector('.mobile-submenu-toggle'); if(t) t.classList.remove('expanded'); }
+            });
+            submenu.classList.toggle('mobile-expanded');
+            toggleBtn.classList.toggle('expanded');
+          });
+        });
+      }
+      if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initMobileSubmenuToggles); }
+      else { initMobileSubmenuToggles(); }
+      var resizeTimer; window.addEventListener('resize', function() { clearTimeout(resizeTimer); resizeTimer = setTimeout(initMobileSubmenuToggles, 250); });
+    })();
+    </script>
+    <script src="/script.js"></script>
+</body></html>
